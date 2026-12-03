@@ -1,5 +1,5 @@
 /*
- * Gantt Chart region plug-in for Oracle APEX (TechRevX, www.techrevx.com)
+ * Gantt Chart region plug-in for Oracle APEX (Aamir Sohail)
  *
  * techrevx.gantt.init( regionId ) is called by the render procedure. It reads the settings and the tasks from
  * #<regionId>_tasks and draws them in #<regionId>_gantt with Frappe Gantt (MIT), plus a toolbar and a table of the

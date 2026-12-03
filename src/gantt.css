@@ -1,4 +1,4 @@
-/* Gantt Chart region plug-in (TechRevX, www.techrevx.com): Frappe Gantt in Universal Theme colors */
+/* Gantt Chart region plug-in (Aamir Sohail): Frappe Gantt in Universal Theme colors */
 .tx-Gantt {
   --tx-gt-bg: var(--ut-component-background-color, #fff);
   --tx-gt-line: var(--ut-component-border-color, rgba(0, 0, 0, .12));

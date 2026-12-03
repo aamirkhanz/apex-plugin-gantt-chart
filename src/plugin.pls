@@ -1,4 +1,4 @@
--- Gantt Chart region plug-in (TechRevX, www.techrevx.com)
+-- Gantt Chart region plug-in (Aamir Sohail)
 -- render: a JSON block with the settings and the tasks, then techrevx.gantt.init (gantt.js), which draws
 --         them with Frappe Gantt (MIT).
 -- ajax:   x01 = LIST  returns the tasks again (refresh)
